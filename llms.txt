@@ -1,0 +1,62 @@
+# Dortmund
+
+> Geotechnical engineering company in Germany, providing professional services in soil mechanics, foundation engineering and site investigation.
+
+## Services
+- [Bemessung Flexibler Fahrbahnen](https://dortmund.geotechnik.sbs/bemessung-flexibler-fahrbahnen/)
+- [Bemessung Geozellen](https://dortmund.geotechnik.sbs/bemessung-geozellen/)
+- [Bemessung Rammpfahlen](https://dortmund.geotechnik.sbs/bemessung-rammpfahlen/)
+- [Bemessung Schottersaulen](https://dortmund.geotechnik.sbs/bemessung-schottersaulen/)
+- [Bemessung Vertikalen Drans](https://dortmund.geotechnik.sbs/bemessung-vertikalen-drans/)
+- [Berechnung Des Sicherheitsfaktors](https://dortmund.geotechnik.sbs/berechnung-des-sicherheitsfaktors/)
+- [Bewertung Bestehender Fahrbahnen](https://dortmund.geotechnik.sbs/bewertung-bestehender-fahrbahnen/)
+- [Bewertung Quellfahigen Boden](https://dortmund.geotechnik.sbs/bewertung-quellfahigen-boden/)
+- [Bewertung Setzungsempfindlichen Boden](https://dortmund.geotechnik.sbs/bewertung-setzungsempfindlichen-boden/)
+- [Bodenerosionsanalyse](https://dortmund.geotechnik.sbs/bodenerosionsanalyse/)
+- [Bodenmechanische Untersuchung](https://dortmund.geotechnik.sbs/bodenmechanische-untersuchung/)
+- [Bodenverbesserung](https://dortmund.geotechnik.sbs/bodenverbesserung/)
+- [Boschungsstabilitatsanalyse](https://dortmund.geotechnik.sbs/boschungsstabilitatsanalyse/)
+- [Cbr Studie Fur Straßenentwurf](https://dortmund.geotechnik.sbs/cbr-studie-fur-straßenentwurf/)
+- [Charakterisierung Residualboden](https://dortmund.geotechnik.sbs/charakterisierung-residualboden/)
+- [Cone Penetration Test](https://dortmund.geotechnik.sbs/cone-penetration-test/)
+- [Deep Soil Mixing](https://dortmund.geotechnik.sbs/deep-soil-mixing/)
+- [Differenzialsetzungsanalyse](https://dortmund.geotechnik.sbs/differenzialsetzungsanalyse/)
+- [Einaxialer Druckversuch](https://dortmund.geotechnik.sbs/einaxialer-druckversuch/)
+- [Elektrische Widerstandsmessung Ves](https://dortmund.geotechnik.sbs/elektrische-widerstandsmessung-ves/)
+- [Erdbebenisolationsbemessung](https://dortmund.geotechnik.sbs/erdbebenisolationsbemessung/)
+- [Erdbebensichere Grundungsbemessung](https://dortmund.geotechnik.sbs/erdbebensichere-grundungsbemessung/)
+- [Erkundung](https://dortmund.geotechnik.sbs/erkundung/)
+- [Feld Flugelscherversuch](https://dortmund.geotechnik.sbs/feld-flugelscherversuch/)
+- [Flachdilatometer Versuch](https://dortmund.geotechnik.sbs/flachdilatometer-versuch/)
+- [Flachgrundungsbemessung](https://dortmund.geotechnik.sbs/flachgrundungsbemessung/)
+- [Fundamente](https://dortmund.geotechnik.sbs/fundamente/)
+- [Geogitter Spezifikation](https://dortmund.geotechnik.sbs/geogitter-spezifikation/)
+- [Geomembran Spezifikation](https://dortmund.geotechnik.sbs/geomembran-spezifikation/)
+- [Geophysik](https://dortmund.geotechnik.sbs/geophysik/)
+- [Geotechnik Deponien](https://dortmund.geotechnik.sbs/geotechnik-deponien/)
+- [Geotechnische Analyse Fur Tunnel](https://dortmund.geotechnik.sbs/geotechnische-analyse-fur-tunnel/)
+- [Geotechnische Bemessung Tiefer Baugruben](https://dortmund.geotechnik.sbs/geotechnische-bemessung-tiefer-baugruben/)
+- [Geotechnische Boschungsuberwachung](https://dortmund.geotechnik.sbs/geotechnische-boschungsuberwachung/)
+- [Geotechnische Entwasserungsbemessung](https://dortmund.geotechnik.sbs/geotechnische-entwasserungsbemessung/)
+- [Geotechnische Straßenentwasserung](https://dortmund.geotechnik.sbs/geotechnische-straßenentwasserung/)
+- [Geotextil Spezifikation](https://dortmund.geotechnik.sbs/geotextil-spezifikation/)
+- [Ground Penetrating Radar](https://dortmund.geotechnik.sbs/ground-penetrating-radar/)
+- [Hange Wande](https://dortmund.geotechnik.sbs/hange-wande/)
+- [Hvsr Mikrotremor Messung](https://dortmund.geotechnik.sbs/hvsr-mikrotremor-messung/)
+- [In Situ Prufungen](https://dortmund.geotechnik.sbs/in-situ-prufungen/)
+- [Injektionsbemessung](https://dortmund.geotechnik.sbs/injektionsbemessung/)
+- [Jet Grouting Bemessung](https://dortmund.geotechnik.sbs/jet-grouting-bemessung/)
+- [Labor](https://dortmund.geotechnik.sbs/labor/)
+- [Labor Durchlassigkeitsversuch](https://dortmund.geotechnik.sbs/labor-durchlassigkeitsversuch/)
+- [Mechanisch Stabilisierter Erdkorper](https://dortmund.geotechnik.sbs/mechanisch-stabilisierter-erdkorper/)
+- [Odometer Konsolidationsversuch](https://dortmund.geotechnik.sbs/odometer-konsolidationsversuch/)
+- [Pfahlanalyse Mantelreibung Vs Spitzendruck](https://dortmund.geotechnik.sbs/pfahlanalyse-mantelreibung-vs-spitzendruck/)
+- [Plattendruckversuch](https://dortmund.geotechnik.sbs/plattendruckversuch/)
+- [Rutschungsbewertung](https://dortmund.geotechnik.sbs/rutschungsbewertung/)
+
+## Contact
+- Website: https://dortmund.geotechnik.sbs/
+
+## About
+This page provides information about geotechnical engineering services available in Germany.
+The company complies with local and international standards including ASTM, ISO and country-specific norms.
